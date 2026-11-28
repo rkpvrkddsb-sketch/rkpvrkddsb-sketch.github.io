@@ -259,7 +259,7 @@
       try { localStorage.setItem("homeLang", home); } catch (e) {}
       window.SITE_LANG = lang; window.HOME_LANG = home;
       document.documentElement.lang = lang;
-      document.write('<script src="' + (lang === "uk" ? "content.js" : "content-" + lang + ".js") + '?v=72"><\/script>');
+      document.write('<script src="' + (lang === "uk" ? "content.js" : "content-" + lang + ".js") + '?v=73"><\/script>');
     })();
   </script>
   <script>
@@ -463,10 +463,10 @@
     // Контакти: заглушки (example.com, посилання без імені користувача) не показуємо
     const c = Object.assign({}, site.contacts);
     const realUrl = u => { try { return new URL(u).pathname.replace(/\/+$/, "").length > 1; } catch (e) { return false; } };
-    ["instagram", "discord", "github", "linkedin", "telegram"].forEach(k => { if (!realUrl(c[k])) c[k] = ""; });
+    ["instagram", "tiktok", "discord", "github", "linkedin", "telegram"].forEach(k => { if (!realUrl(c[k])) c[k] = ""; });
     if (!c.email || /@example\./i.test(c.email)) c.email = "";
     $("mail").textContent = c.email; $("mail").href = "mailto:" + c.email; $("mail").hidden = !c.email;
-    const SOC = [["Instagram", c.instagram], ["Discord", c.discord], ["Telegram", c.telegram], ["GitHub", c.github], ["LinkedIn", c.linkedin]];
+    const SOC = [["Instagram", c.instagram], ["TikTok", c.tiktok], ["Discord", c.discord], ["Telegram", c.telegram], ["GitHub", c.github], ["LinkedIn", c.linkedin]];
     $("socials").innerHTML = SOC.filter(([, u]) => u).map(([n, u], i) => `<a class="btn magnet${i ? "" : " primary"}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${n} ↗</a>`).join('');
 
     $("contact-soon").hidden = !!(c.email || SOC.some(([, u]) => u));
