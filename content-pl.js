@@ -231,6 +231,8 @@ const site_pl = {
   ],
 
   contacts: {
+    instagram: "https://www.instagram.com/j13_team/",
+    discord: "https://discord.gg/EvvuTusm",
     email: "hello@example.com",
     github: "https://github.com/",
     linkedin: "https://linkedin.com/",
