@@ -234,6 +234,7 @@ const site_es = {
     instagram: "https://www.instagram.com/j13_team/",
     discord: "https://discord.gg/EvvuTusm",
     tiktok: "https://www.tiktok.com/@j13_team",
+    x: "https://x.com/j13_team",
     email: "hello@example.com",
     github: "https://github.com/",
     linkedin: "https://linkedin.com/",
