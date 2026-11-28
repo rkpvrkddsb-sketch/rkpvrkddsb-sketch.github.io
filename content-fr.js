@@ -19,7 +19,7 @@ const site_fr = {
   // Running line under the first screen
   marquee: [
     { text: "Plateformes web",     project: "hotel" },
-    { text: "Cartes de connaissances", project: "maps" },
+    { text: "Vernola", project: "maps" },
     { text: "Jeu mobile", project: "game" },
     { text: "Bots Telegram",     project: "bots" },
     { text: "Bots WhatsApp",     project: "bots" },
@@ -67,24 +67,25 @@ const site_fr = {
     },
     {
       slug: "maps",
-      title: "Cartes de connaissances",
+      title: "Vernola",
       year: "2026",
-      status: "en cours",
+      status: "en test",
+      live: true,
       description:
-        "Cartes de connaissances en équipe : découpez n'importe quel sujet en branches, ajoutez fiches, photos et liens, et faites-les grandir ensemble. Claude aide à rédiger les branches.",
-      tech: ["Appli web", "Travail d'équipe", "Claude AI"],
+        "Vernola est une appli pour Windows et Mac où les cartes de connaissances enseignent : découpez un sujet en branches, révisez des fiches et montrez des processus en mouvement. Fonctionne hors ligne. Actuellement en test.",
+      tech: ["Windows et Mac", "Hors ligne", "Assistant IA"],
       mock: "duo",            // картка: великий скрін у браузері + телефон (з gallery)
       image: "",
-      link: "",
+      link: "https://rkpvrkddsb-sketch.github.io/vernola/",
       details: {
-        task: "Le savoir de l'équipe est éparpillé entre notes, chats et documents — un nouveau met une semaine à s'y retrouver.",
-        solution: "Des cartes vivantes : sujet → branches → fiches « Comment ça marche », « Nuance », « Risque ». Cartes d'équipe, partagées et personnelles, 6 thèmes, historique, et Claude propose sous-thèmes et explications en quelques secondes.",
-        result: "L'objectif : qu'un sujet complexe tienne sur un écran, que chacun enrichisse la carte et que tous voient les changements aussitôt. En cours de développement.",
-        features: ["Branches et sous-thèmes en glisser-déposer", "Fiches : Comment ça marche, Nuance, Risque, Exemple…", "Claude rédige branches, fiches et explications", "Cartes d'équipe, partagées et personnelles", "6 thèmes, couleurs et polices perso", "Photos, liens entre blocs, historique"],
+        task: "Le savoir est éparpillé entre notes, chats et documents : un sujet complexe est difficile à voir en entier, et encore plus à apprendre.",
+        solution: "Une appli de bureau où chaque sujet se découpe en blocs, branches et liens. Fiches à répétition espacée et mode examen, scénarios animés de processus, survol 3D de la carte et plusieurs langues dans une même carte.",
+        result: "Vernola est en test : on peut déjà la télécharger gratuitement pour Windows et Mac depuis son site. Nous recueillons des avis avant la sortie complète.",
+        features: ["Cartes avec branches, blocs et liens", "Apprentissage : fiches à répétition espacée et mode examen", "Scénarios animés de processus et enregistrement vidéo", "Survol 3D de la carte", "Plusieurs langues dans une carte", "Fonctionne hors ligne, vos données restent sur votre ordinateur"],
         gallery: [
-          { src: "images/km-map.jpg", kind: "desk", cap: "Carte « Lancer une appli mobile »" },
-          { src: "images/km-home.jpg", kind: "desk", cap: "Toutes les cartes de l'équipe" },
-          { src: "images/km-phone.jpg", kind: "phone", cap: "Sur téléphone" }
+          { src: "images/km-map.jpg", kind: "desk", cap: "Une carte dans Vernola" },
+          { src: "images/km-home.jpg", kind: "desk", cap: "Toutes les cartes" },
+          { src: "images/km-phone.jpg", kind: "phone", cap: "Fenêtre étroite" }
         ]
       }
     },

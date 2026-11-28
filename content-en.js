@@ -19,7 +19,7 @@ const site_en = {
   // Running line under the first screen
   marquee: [
     { text: "Web platforms",     project: "hotel" },
-    { text: "Knowledge maps", project: "maps" },
+    { text: "Vernola", project: "maps" },
     { text: "Mobile game", project: "game" },
     { text: "Telegram bots",     project: "bots" },
     { text: "WhatsApp bots",     project: "bots" },
@@ -67,24 +67,25 @@ const site_en = {
     },
     {
       slug: "maps",
-      title: "Knowledge maps",
+      title: "Vernola",
       year: "2026",
-      status: "in progress",
+      status: "in testing",
+      live: true,
       description:
-        "Team knowledge maps: break any topic into branches, add explanation cards, photos and links, and grow maps together. Claude helps draft the branches.",
-      tech: ["Web app", "Collaboration", "Claude AI"],
+        "Vernola is a Windows and Mac app where knowledge maps teach: break any topic into branches, review cards and show processes in motion. Works offline. Now in testing.",
+      tech: ["Windows & Mac", "Offline", "AI assistant"],
       mock: "duo",            // картка: великий скрін у браузері + телефон (з gallery)
       image: "",
-      link: "",
+      link: "https://rkpvrkddsb-sketch.github.io/vernola/",
       details: {
-        task: "Team knowledge is scattered across notes, chats and documents — a new person spends a week figuring out where things are.",
-        solution: "Living knowledge maps: topic → branches → cards like «How it works», «Nuance», «Risk». Team, shared and personal maps, 6 themes, a change log, and Claude suggests subtopics and explanations in seconds.",
-        result: "The goal: a complex topic fits on one screen, every member adds to the map, and changes show up for everyone instantly. In development now.",
-        features: ["Branches and subtopics with drag & drop", "Cards: How it works, Nuance, Risk, Example…", "Claude drafts branches, cards and explanations", "Team, shared and personal maps", "6 themes, custom colours and fonts", "Photos, links between blocks, change log"],
+        task: "Knowledge is scattered across notes, chats and documents: a complex topic is hard to see as a whole, and even harder to learn.",
+        solution: "A desktop app where any topic breaks down into blocks, branches and links. Spaced-repetition cards and exam mode, animated process scenarios, a 3D fly-through of the map and several languages in one map.",
+        result: "Vernola is in testing now: you can already download it for free for Windows and Mac from its website. We're collecting feedback before the full release.",
+        features: ["Maps with branches, blocks and links", "Learning: spaced-repetition cards and exam mode", "Animated process scenarios and video recording", "3D fly-through of the map", "Several languages in one map", "Works offline, your data stays on your computer"],
         gallery: [
-          { src: "images/km-map.jpg", kind: "desk", cap: "Map «How to launch a mobile app»" },
-          { src: "images/km-home.jpg", kind: "desk", cap: "All team maps" },
-          { src: "images/km-phone.jpg", kind: "phone", cap: "On the phone" }
+          { src: "images/km-map.jpg", kind: "desk", cap: "A map in Vernola" },
+          { src: "images/km-home.jpg", kind: "desk", cap: "All maps" },
+          { src: "images/km-phone.jpg", kind: "phone", cap: "Narrow window" }
         ]
       }
     },

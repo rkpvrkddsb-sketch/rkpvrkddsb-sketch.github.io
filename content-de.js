@@ -19,7 +19,7 @@ const site_de = {
   // Running line under the first screen
   marquee: [
     { text: "Webplattformen",     project: "hotel" },
-    { text: "Wissenskarten", project: "maps" },
+    { text: "Vernola", project: "maps" },
     { text: "Mobile Game", project: "game" },
     { text: "Telegram-Bots",     project: "bots" },
     { text: "WhatsApp-Bots",     project: "bots" },
@@ -67,24 +67,25 @@ const site_de = {
     },
     {
       slug: "maps",
-      title: "Wissenskarten",
+      title: "Vernola",
       year: "2026",
-      status: "in Arbeit",
+      status: "im Test",
+      live: true,
       description:
-        "Wissenskarten fürs Team: Zerlege jedes Thema in Zweige, füge Erklärkarten, Fotos und Verknüpfungen hinzu und baue die Karten gemeinsam aus. Claude hilft beim Entwurf.",
-      tech: ["Web-App", "Zusammenarbeit", "Claude AI"],
+        "Vernola ist eine App für Windows und Mac, in der Wissenskarten lehren: Themen in Zweige gliedern, Karteikarten wiederholen und Abläufe in Bewegung zeigen. Funktioniert offline. Jetzt im Test.",
+      tech: ["Windows & Mac", "Offline", "KI-Assistent"],
       mock: "duo",            // картка: великий скрін у браузері + телефон (з gallery)
       image: "",
-      link: "",
+      link: "https://rkpvrkddsb-sketch.github.io/vernola/",
       details: {
-        task: "Teamwissen liegt verstreut in Notizen, Chats und Dokumenten — neue Leute brauchen eine Woche, um sich zurechtzufinden.",
-        solution: "Lebendige Wissenskarten: Thema → Zweige → Karten wie «So funktioniert's», «Nuance», «Risiko». Team-, geteilte und private Karten, 6 Designs, Änderungsprotokoll, und Claude schlägt in Sekunden Unterthemen vor.",
-        result: "Das Ziel: Ein komplexes Thema passt auf einen Bildschirm, jeder ergänzt die Karte, und Änderungen sind sofort für alle sichtbar. Gerade in Entwicklung.",
-        features: ["Zweige und Unterthemen per Drag & Drop", "Karten: So funktioniert's, Nuance, Risiko, Beispiel…", "Claude entwirft Zweige, Karten und Erklärungen", "Team-, geteilte und private Karten", "6 Designs, eigene Farben und Schriften", "Fotos, Verknüpfungen, Änderungsprotokoll"],
+        task: "Wissen ist über Notizen, Chats und Dokumente verstreut: Ein komplexes Thema lässt sich schwer als Ganzes sehen und noch schwerer lernen.",
+        solution: "Eine Desktop-App, in der sich jedes Thema in Blöcke, Zweige und Verbindungen gliedert. Karteikarten mit Spaced Repetition und Prüfungsmodus, animierte Ablauf-Szenarien, ein 3D-Flug über die Karte und mehrere Sprachen in einer Karte.",
+        result: "Vernola ist jetzt im Test: Die App lässt sich bereits kostenlos für Windows und Mac auf ihrer Website herunterladen. Wir sammeln Feedback vor dem vollen Release.",
+        features: ["Karten mit Zweigen, Blöcken und Verbindungen", "Lernen: Karteikarten mit Spaced Repetition und Prüfungsmodus", "Animierte Ablauf-Szenarien und Videoaufnahme", "3D-Flug über die Karte", "Mehrere Sprachen in einer Karte", "Funktioniert offline, Daten bleiben auf dem Computer"],
         gallery: [
-          { src: "images/km-map.jpg", kind: "desk", cap: "Karte «Eine Mobile App starten»" },
-          { src: "images/km-home.jpg", kind: "desk", cap: "Alle Teamkarten" },
-          { src: "images/km-phone.jpg", kind: "phone", cap: "Auf dem Handy" }
+          { src: "images/km-map.jpg", kind: "desk", cap: "Eine Karte in Vernola" },
+          { src: "images/km-home.jpg", kind: "desk", cap: "Alle Karten" },
+          { src: "images/km-phone.jpg", kind: "phone", cap: "Schmales Fenster" }
         ]
       }
     },

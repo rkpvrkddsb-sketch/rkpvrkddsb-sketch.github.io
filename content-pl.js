@@ -19,7 +19,7 @@ const site_pl = {
   // Running line under the first screen
   marquee: [
     { text: "Platformy internetowe",     project: "hotel" },
-    { text: "Mapy wiedzy", project: "maps" },
+    { text: "Vernola", project: "maps" },
     { text: "Gra mobilna", project: "game" },
     { text: "Boty Telegram",     project: "bots" },
     { text: "Boty WhatsApp",     project: "bots" },
@@ -67,24 +67,25 @@ const site_pl = {
     },
     {
       slug: "maps",
-      title: "Mapy wiedzy",
+      title: "Vernola",
       year: "2026",
-      status: "w trakcie",
+      status: "w testach",
+      live: true,
       description:
-        "Zespołowe mapy wiedzy: rozbij dowolny temat na gałęzie, dodawaj karty z wyjaśnieniami, zdjęcia i powiązania, rozwijajcie mapy razem. Claude pomaga ułożyć gałęzie.",
-      tech: ["Aplikacja webowa", "Praca zespołowa", "Claude AI"],
+        "Vernola to aplikacja na Windows i Mac, w której mapy wiedzy uczą: rozkładaj temat na gałęzie, powtarzaj fiszki i pokazuj procesy w ruchu. Działa offline. Teraz w testach.",
+      tech: ["Windows i Mac", "Offline", "Asystent AI"],
       mock: "duo",            // картка: великий скрін у браузері + телефон (з gallery)
       image: "",
-      link: "",
+      link: "https://rkpvrkddsb-sketch.github.io/vernola/",
       details: {
-        task: "Wiedza zespołu jest rozrzucona po notatkach, czatach i dokumentach — nowa osoba tydzień szuka, co gdzie jest.",
-        solution: "Żywe mapy wiedzy: temat → gałęzie → karty «Jak działa», «Niuans», «Ryzyko». Mapy zespołowe, współdzielone i prywatne, 6 motywów, dziennik zmian, a Claude w sekundy proponuje podtematy i wyjaśnienia.",
-        result: "Cel: złożony temat mieści się na jednym ekranie, każdy uzupełnia mapę, a zmiany od razu widzą wszyscy. Teraz w produkcji.",
-        features: ["Gałęzie i podtematy z przeciąganiem", "Karty: Jak działa, Niuans, Ryzyko, Przykład…", "Claude układa gałęzie, karty i wyjaśnienia", "Mapy zespołowe, współdzielone i prywatne", "6 motywów, własne kolory i czcionki", "Zdjęcia, powiązania bloków, dziennik zmian"],
+        task: "Wiedza jest rozrzucona po notatkach, czatach i dokumentach: złożony temat trudno zobaczyć w całości, a jeszcze trudniej się go nauczyć.",
+        solution: "Aplikacja na komputer, w której każdy temat rozkłada się na bloki, gałęzie i połączenia. Fiszki z powtórkami w odstępach i tryb egzaminu, animowane scenariusze procesów, przelot 3D nad mapą i kilka języków w jednej mapie.",
+        result: "Vernola jest teraz w testach: można ją już bezpłatnie pobrać na Windows i Mac z jej strony. Zbieramy opinie przed pełną premierą.",
+        features: ["Mapy z gałęziami, blokami i połączeniami", "Nauka: fiszki z powtórkami w odstępach i tryb egzaminu", "Animowane scenariusze procesów i nagrywanie wideo", "Przelot 3D nad mapą", "Kilka języków w jednej mapie", "Działa offline, dane zostają na komputerze"],
         gallery: [
-          { src: "images/km-map.jpg", kind: "desk", cap: "Mapa «Jak wypuścić aplikację mobilną»" },
-          { src: "images/km-home.jpg", kind: "desk", cap: "Wszystkie mapy zespołu" },
-          { src: "images/km-phone.jpg", kind: "phone", cap: "Na telefonie" }
+          { src: "images/km-map.jpg", kind: "desk", cap: "Mapa w Vernola" },
+          { src: "images/km-home.jpg", kind: "desk", cap: "Wszystkie mapy" },
+          { src: "images/km-phone.jpg", kind: "phone", cap: "Wąskie okno" }
         ]
       }
     },

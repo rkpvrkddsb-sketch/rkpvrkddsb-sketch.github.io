@@ -19,7 +19,7 @@ const site_it = {
   // Running line under the first screen
   marquee: [
     { text: "Piattaforme web",     project: "hotel" },
-    { text: "Mappe della conoscenza", project: "maps" },
+    { text: "Vernola", project: "maps" },
     { text: "Gioco mobile", project: "game" },
     { text: "Bot Telegram",     project: "bots" },
     { text: "Bot WhatsApp",     project: "bots" },
@@ -67,24 +67,25 @@ const site_it = {
     },
     {
       slug: "maps",
-      title: "Mappe della conoscenza",
+      title: "Vernola",
       year: "2026",
-      status: "in sviluppo",
+      status: "in test",
+      live: true,
       description:
-        "Mappe della conoscenza per il team: dividi qualsiasi tema in rami, aggiungi schede, foto e collegamenti e fatele crescere insieme. Claude aiuta a creare i rami.",
-      tech: ["Web app", "Lavoro di squadra", "Claude AI"],
+        "Vernola è un'app per Windows e Mac in cui le mappe della conoscenza insegnano: dividi un tema in rami, ripassa le schede e mostra i processi in movimento. Funziona offline. Ora in test.",
+      tech: ["Windows e Mac", "Offline", "Assistente IA"],
       mock: "duo",            // картка: великий скрін у браузері + телефон (з gallery)
       image: "",
-      link: "",
+      link: "https://rkpvrkddsb-sketch.github.io/vernola/",
       details: {
-        task: "La conoscenza del team è sparsa tra note, chat e documenti: una persona nuova impiega una settimana a orientarsi.",
-        solution: "Mappe vive: tema → rami → schede «Come funziona», «Sfumatura», «Rischio». Mappe di team, condivise e personali, 6 temi, cronologia, e Claude propone sottotemi e spiegazioni in pochi secondi.",
-        result: "L'obiettivo: un tema complesso sta in una schermata, ognuno arricchisce la mappa e tutti vedono subito le modifiche. Ora in sviluppo.",
-        features: ["Rami e sottotemi con trascinamento", "Schede: Come funziona, Sfumatura, Rischio, Esempio…", "Claude crea rami, schede e spiegazioni", "Mappe di team, condivise e personali", "6 temi, colori e font personalizzati", "Foto, collegamenti tra blocchi, cronologia"],
+        task: "La conoscenza è sparsa tra note, chat e documenti: un tema complesso è difficile da vedere per intero e ancora più da imparare.",
+        solution: "Un'app per computer in cui ogni tema si divide in blocchi, rami e collegamenti. Schede con ripetizione dilazionata e modalità esame, scenari animati dei processi, volo 3D sulla mappa e più lingue nella stessa mappa.",
+        result: "Vernola è in test: si può già scaricare gratis per Windows e Mac dal suo sito. Raccogliamo feedback prima del rilascio completo.",
+        features: ["Mappe con rami, blocchi e collegamenti", "Studio: schede con ripetizione dilazionata e modalità esame", "Scenari animati dei processi e registrazione video", "Volo 3D sulla mappa", "Più lingue in una mappa", "Funziona offline, i dati restano sul tuo computer"],
         gallery: [
-          { src: "images/km-map.jpg", kind: "desk", cap: "Mappa «Come lanciare un'app mobile»" },
-          { src: "images/km-home.jpg", kind: "desk", cap: "Tutte le mappe del team" },
-          { src: "images/km-phone.jpg", kind: "phone", cap: "Sul telefono" }
+          { src: "images/km-map.jpg", kind: "desk", cap: "Una mappa in Vernola" },
+          { src: "images/km-home.jpg", kind: "desk", cap: "Tutte le mappe" },
+          { src: "images/km-phone.jpg", kind: "phone", cap: "Finestra stretta" }
         ]
       }
     },
