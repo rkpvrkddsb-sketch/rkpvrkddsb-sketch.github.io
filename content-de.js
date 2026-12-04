@@ -20,6 +20,8 @@ const site_de = {
   marquee: [
     { text: "Webplattformen",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Für Bands", project: "kulisy" },
     { text: "Mobile Game", project: "game" },
     { text: "Telegram-Bots",     project: "bots" },
     { text: "WhatsApp-Bots",     project: "bots" },
@@ -86,6 +88,33 @@ const site_de = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Eine Karte in Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Alle Karten" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Schmales Fenster" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "in Entwicklung",
+      description:
+        "Kulisy ist eine App für Bands und ihre Crew: Tour, Tagesablauf am Showtag, Bühnenplan, Setlist, Rider und Finanzen an einem Ort. Das Management plant, Technik und Band sehen einen fertigen Plan.",
+      tech: ["Web-App", "Handy + Desktop", "Für Bands & Touren"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Eine Tour läuft über Dutzende Chats, Tabellen und PDFs: wer wann ankommt, wo der Verstärker steht, welche Setlist heute gilt. Irgendetwas geht immer in letzter Minute verloren.",
+        solution: "Eine App für die ganze Tour: Konzertkalender mit Status jedes Termins, Tagesablauf, Bühnenplan per Drag-and-drop, Setlist mit Timing, Rider, Crew, Gästeliste und Finanzen pro Show.",
+        result: "Jetzt in Entwicklung. Ziel: Am Showtag öffnet die ganze Crew eine Seite und weiß, was zu tun ist – auch offline.",
+        features: ["Tour: Terminkalender und Status jeder Show", "Tagesablauf: vom Load-in bis zum Auftritt", "Bühnenplan: Equipment mit Maus oder Finger verschieben", "Setlist mit Timing und Notizen", "Rider, Crew und Gästeliste", "Finanzen: Gage, Merch und Kosten pro Show"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Bühnenplan" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Tagesablauf am Showtag" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Tour und Status der Termine" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Showtag auf dem Handy" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Bühne auf dem Handy" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
         ]
       }
     },

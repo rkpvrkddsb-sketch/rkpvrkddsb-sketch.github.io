@@ -48,7 +48,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=70">
+  <link rel="stylesheet" href="style.css?v=71">
   <script>
     // Заставка: перший візит — «креслення» логотипа; перезавантаження / зміна мови — коротке «Завантаження…»
     try {
@@ -259,7 +259,7 @@
       try { localStorage.setItem("homeLang", home); } catch (e) {}
       window.SITE_LANG = lang; window.HOME_LANG = home;
       document.documentElement.lang = lang;
-      document.write('<script src="' + (lang === "uk" ? "content.js" : "content-" + lang + ".js") + '?v=74"><\/script>');
+      document.write('<script src="' + (lang === "uk" ? "content.js" : "content-" + lang + ".js") + '?v=75"><\/script>');
     })();
   </script>
   <script>
@@ -428,7 +428,7 @@
       <a class="project reveal" href="#p-${esc(p.slug)}">
         <div class="info">
           <div class="row">${pills(p, i)}</div>
-          <h3>${esc(p.title)}</h3>
+          <h3>${p.icon ? `<img class="app-ico" src="${esc(p.icon)}" alt="" width="40" height="40">` : ""}${esc(p.title)}</h3>
           <p>${esc(p.description)}</p>
           <span class="more">${T.more} <b>→</b></span>
           <div class="tags">${(p.tech || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
@@ -493,7 +493,7 @@
           <div class="wrap">
             <a href="#projects" class="back">${T.back}</a>
             <div class="row reveal">${pills(p, i)}</div>
-            <h1 class="pp-title reveal">${esc(p.title)}</h1>
+            <h1 class="pp-title reveal">${p.icon ? `<img class="app-ico" src="${esc(p.icon)}" alt="" width="72" height="72">` : ""}${esc(p.title)}</h1>
             <p class="pp-lead reveal">${esc(p.description)}</p>
             <div class="row reveal" style="margin-top:28px">
               <div class="tags" style="padding:0;margin:0">${(p.tech || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>

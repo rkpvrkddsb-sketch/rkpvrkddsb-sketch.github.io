@@ -20,6 +20,8 @@ const site_en = {
   marquee: [
     { text: "Web platforms",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "For bands", project: "kulisy" },
     { text: "Mobile game", project: "game" },
     { text: "Telegram bots",     project: "bots" },
     { text: "WhatsApp bots",     project: "bots" },
@@ -86,6 +88,33 @@ const site_en = {
           { src: "images/km-map.jpg", kind: "desk", cap: "A map in Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "All maps" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Narrow window" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "in development",
+      description:
+        "Kulisy is an app for a band and its crew: tour, show-day schedule, stage plot, setlist, rider and money in one place. The manager builds it all, and techs and artists see a ready plan.",
+      tech: ["Web app", "Phone + desktop", "For bands & tours"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "A band's tour runs on dozens of chats, spreadsheets and PDFs: who loads in when, where the amp goes, which setlist tonight. Something always gets lost at the last minute.",
+        solution: "One app for the whole tour: a show calendar with readiness for each date, a show-day schedule, a drag-and-drop stage plot, a timed setlist, rider, crew, guest list and money per show.",
+        result: "In development now. The goal: on show day the whole crew opens one page and knows what to do, even offline.",
+        features: ["Tour: date calendar and readiness of each show", "Day sheet: from load-in to stage time", "Stage plot: drag gear with a mouse or finger", "Setlist with timing and notes", "Rider, crew and guest list", "Money: fee, merch and costs per show"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Stage plot" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Show-day schedule" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Tour and date readiness" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Show day on a phone" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Stage on a phone" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
         ]
       }
     },

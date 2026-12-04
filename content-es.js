@@ -20,6 +20,8 @@ const site_es = {
   marquee: [
     { text: "Plataformas web",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Para bandas", project: "kulisy" },
     { text: "Juego móvil", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
     { text: "Bots de WhatsApp",     project: "bots" },
@@ -86,6 +88,33 @@ const site_es = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Un mapa en Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Todos los mapas" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Ventana estrecha" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "en desarrollo",
+      description:
+        "Kulisy es una app para una banda y su equipo: gira, horario del día del concierto, plano del escenario, setlist, rider y dinero en un solo lugar. El mánager lo arma y técnicos y músicos ven un plan listo.",
+      tech: ["App web", "Móvil + ordenador", "Para bandas y giras"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Una gira vive en decenas de chats, hojas de cálculo y PDF: quién llega cuándo, dónde va el ampli, qué setlist toca hoy. Siempre se pierde algo en el último momento.",
+        solution: "Una sola app para toda la gira: calendario de conciertos con el estado de cada fecha, horario del día del show, plano del escenario arrastrable, setlist con tiempos, rider, equipo, lista de invitados y dinero por concierto.",
+        result: "Ahora en desarrollo. El objetivo: el día del concierto todo el equipo abre una sola página y sabe qué hacer, incluso sin conexión.",
+        features: ["Gira: calendario y estado de cada fecha", "Horario del día: de la descarga a salir al escenario", "Plano del escenario: arrastra el equipo con ratón o dedo", "Setlist con tiempos y notas", "Rider, equipo y lista de invitados", "Dinero: caché, merch y gastos por concierto"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Plano del escenario" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Horario del día del show" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Gira y estado de fechas" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Día del show en el móvil" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Escenario en el móvil" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
         ]
       }
     },

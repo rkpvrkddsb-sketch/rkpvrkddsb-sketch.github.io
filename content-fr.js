@@ -20,6 +20,8 @@ const site_fr = {
   marquee: [
     { text: "Plateformes web",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Pour les groupes", project: "kulisy" },
     { text: "Jeu mobile", project: "game" },
     { text: "Bots Telegram",     project: "bots" },
     { text: "Bots WhatsApp",     project: "bots" },
@@ -86,6 +88,33 @@ const site_fr = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Une carte dans Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Toutes les cartes" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Fenêtre étroite" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "en développement",
+      description:
+        "Kulisy est une appli pour un groupe et son équipe : tournée, planning du jour J, plan de scène, setlist, rider et finances au même endroit. Le manager prépare tout, techniciens et musiciens voient un plan prêt.",
+      tech: ["Appli web", "Mobile + ordinateur", "Pour groupes et tournées"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Une tournée repose sur des dizaines de chats, tableurs et PDF : qui arrive quand, où va l'ampli, quelle setlist ce soir. Il y a toujours quelque chose qui se perd au dernier moment.",
+        solution: "Une seule appli pour toute la tournée : calendrier des concerts avec l'état de chaque date, planning du jour J, plan de scène en glisser-déposer, setlist minutée, rider, équipe, liste d'invités et finances par concert.",
+        result: "En développement. Objectif : le jour du concert, toute l'équipe ouvre une seule page et sait quoi faire, même hors ligne.",
+        features: ["Tournée : calendrier et état de chaque date", "Planning du jour : du déchargement à la montée sur scène", "Plan de scène : déplacez le matériel à la souris ou au doigt", "Setlist minutée avec notes", "Rider, équipe et liste d'invités", "Finances : cachet, merch et dépenses par concert"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Plan de scène" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Planning du jour J" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Tournée et état des dates" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Jour J sur mobile" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Scène sur mobile" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
         ]
       }
     },

@@ -20,6 +20,8 @@ const site_pl = {
   marquee: [
     { text: "Platformy internetowe",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Dla zespołów", project: "kulisy" },
     { text: "Gra mobilna", project: "game" },
     { text: "Boty Telegram",     project: "bots" },
     { text: "Boty WhatsApp",     project: "bots" },
@@ -86,6 +88,33 @@ const site_pl = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Mapa w Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Wszystkie mapy" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Wąskie okno" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "w trakcie tworzenia",
+      description:
+        "Kulisy to aplikacja dla zespołu i jego ekipy: trasa, plan dnia koncertu, plan sceny, setlista, rider i pieniądze w jednym miejscu. Menedżer wszystko układa, a technicy i muzycy widzą gotowy plan.",
+      tech: ["Aplikacja webowa", "Telefon + komputer", "Dla zespołów i tras"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Trasa zespołu opiera się na dziesiątkach czatów, arkuszy i PDF-ów: kto kiedy przyjeżdża, gdzie stoi wzmacniacz, jaka setlista dziś. Zawsze coś ginie w ostatniej chwili.",
+        solution: "Jedna aplikacja na całą trasę: kalendarz koncertów z gotowością każdej daty, plan dnia koncertu, plan sceny z przeciąganiem sprzętu, setlista z czasami, rider, ekipa, lista gości i pieniądze dla każdego koncertu.",
+        result: "Teraz w trakcie tworzenia. Cel: w dniu koncertu cała ekipa otwiera jedną stronę i wie, co robić, nawet offline.",
+        features: ["Trasa: kalendarz dat i gotowość każdego koncertu", "Plan dnia: od przyjazdu do wyjścia na scenę", "Plan sceny: sprzęt przeciągasz myszką lub palcem", "Setlista z czasami i notatkami", "Rider, ekipa i lista gości", "Pieniądze: gaża, merch i koszty każdego koncertu"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Plan sceny" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Plan dnia koncertu" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Trasa i gotowość dat" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Dzień koncertu na telefonie" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Scena na telefonie" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlista" }
         ]
       }
     },

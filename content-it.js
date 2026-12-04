@@ -20,6 +20,8 @@ const site_it = {
   marquee: [
     { text: "Piattaforme web",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Per band", project: "kulisy" },
     { text: "Gioco mobile", project: "game" },
     { text: "Bot Telegram",     project: "bots" },
     { text: "Bot WhatsApp",     project: "bots" },
@@ -86,6 +88,33 @@ const site_it = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Una mappa in Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Tutte le mappe" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Finestra stretta" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "in sviluppo",
+      description:
+        "Kulisy è un'app per una band e il suo staff: tour, programma del giorno del concerto, stage plot, scaletta, rider e soldi in un unico posto. Il manager prepara tutto, tecnici e musicisti vedono un piano pronto.",
+      tech: ["App web", "Telefono + computer", "Per band e tour"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Un tour si regge su decine di chat, fogli di calcolo e PDF: chi arriva quando, dove va l'ampli, quale scaletta stasera. Qualcosa si perde sempre all'ultimo momento.",
+        solution: "Un'unica app per tutto il tour: calendario dei concerti con lo stato di ogni data, programma della giornata, stage plot con trascinamento, scaletta con tempi, rider, staff, lista ospiti e soldi per ogni concerto.",
+        result: "Ora in sviluppo. L'obiettivo: il giorno del concerto tutto lo staff apre una sola pagina e sa cosa fare, anche offline.",
+        features: ["Tour: calendario e stato di ogni data", "Programma del giorno: dal carico all'ingresso sul palco", "Stage plot: sposta l'attrezzatura con mouse o dito", "Scaletta con tempi e note", "Rider, staff e lista ospiti", "Soldi: cachet, merch e spese per concerto"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Stage plot" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Programma del giorno del concerto" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Tour e stato delle date" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Giorno del concerto sul telefono" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Palco sul telefono" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Scaletta" }
         ]
       }
     },

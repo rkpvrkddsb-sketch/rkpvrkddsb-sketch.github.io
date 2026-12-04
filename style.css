@@ -1321,3 +1321,6 @@ body[data-accent="glow"] .shot-frame:hover { box-shadow: 0 30px 50px -24px rgba(
   .fan-ph { width: 36%; border-radius: 18px; padding: 4px; } .fan-ph img { border-radius: 14px; }
   .fan-ph.f1 { transform: translate(-104%, -46%) rotate(-6deg) scale(.86); } .fan-ph.f2 { transform: translate(4%, -46%) rotate(6deg) scale(.86); }
 }
+
+/* Іконка застосунку біля назви проєкту (поле icon у content.js) */
+.app-ico { display: inline-block; width: .95em; height: .95em; border-radius: 22%; vertical-align: -.12em; margin-right: .32em; box-shadow: 0 0 0 1px var(--line); }

@@ -20,6 +20,8 @@ const site_pt = {
   marquee: [
     { text: "Plataformas web",     project: "hotel" },
     { text: "Vernola", project: "maps" },
+    { text: "Kulisy", project: "kulisy" },
+    { text: "Para bandas", project: "kulisy" },
     { text: "Jogo mobile", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
     { text: "Bots de WhatsApp",     project: "bots" },
@@ -86,6 +88,33 @@ const site_pt = {
           { src: "images/km-map.jpg", kind: "desk", cap: "Um mapa no Vernola" },
           { src: "images/km-home.jpg", kind: "desk", cap: "Todos os mapas" },
           { src: "images/km-phone.jpg", kind: "phone", cap: "Janela estreita" }
+        ]
+      }
+    },
+    {
+      slug: "kulisy",
+      title: "Kulisy",
+      icon: "images/kulisy-icon.svg",
+      year: "2026",
+      status: "em desenvolvimento",
+      description:
+        "Kulisy é um app para uma banda e sua equipe: turnê, cronograma do dia do show, mapa de palco, setlist, rider e dinheiro num só lugar. O empresário monta tudo, e técnicos e músicos veem um plano pronto.",
+      tech: ["App web", "Celular + computador", "Para bandas e turnês"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Uma turnê depende de dezenas de chats, planilhas e PDFs: quem chega quando, onde fica o amplificador, qual setlist hoje. Sempre algo se perde na última hora.",
+        solution: "Um único app para a turnê inteira: calendário de shows com o status de cada data, cronograma do dia, mapa de palco com arrastar e soltar, setlist com tempos, rider, equipe, lista de convidados e dinheiro por show.",
+        result: "Em desenvolvimento. O objetivo: no dia do show, toda a equipe abre uma página e sabe o que fazer, mesmo offline.",
+        features: ["Turnê: calendário e status de cada show", "Cronograma do dia: da chegada à subida ao palco", "Mapa de palco: arraste o equipamento com mouse ou dedo", "Setlist com tempos e notas", "Rider, equipe e lista de convidados", "Dinheiro: cachê, merch e custos por show"],
+        gallery: [
+          { src: "images/kul-stage.jpg", kind: "desk", cap: "Mapa de palco" },
+          { src: "images/kul-day.jpg", kind: "desk", cap: "Cronograma do dia do show" },
+          { src: "images/kul-tour.jpg", kind: "desk", cap: "Turnê e status das datas" },
+          { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Dia do show no celular" },
+          { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Palco no celular" },
+          { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
         ]
       }
     },
