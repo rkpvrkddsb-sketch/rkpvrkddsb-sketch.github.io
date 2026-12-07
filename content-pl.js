@@ -22,6 +22,8 @@ const site_pl = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Dla zespołów", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Kalkulator prądu", project: "wattly" },
     { text: "Gra mobilna", project: "game" },
     { text: "Boty Telegram",     project: "bots" },
     { text: "Boty WhatsApp",     project: "bots" },
@@ -115,6 +117,34 @@ const site_pl = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Dzień koncertu na telefonie" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Scena na telefonie" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlista" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "w trakcie tworzenia",
+      description:
+        "Wattly to kalkulator prądu: dodaj swoje urządzenia i od razu zobacz, ile kosztują dziennie, miesięcznie i rocznie. Do tego panele słoneczne, wyłączenia prądu i porady, jak płacić mniej.",
+      tech: ["Aplikacja webowa", "Telefon + komputer", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Rachunek za prąd przychodzi jako jedna liczba i nie wiadomo, co zużywa najwięcej: komputer, bojler czy NAS. Podczas wyłączeń trzeba też wiedzieć, na ile starczy stacji zasilania.",
+        solution: "Kalkulator, w którym każde urządzenie ma własną moc, godziny i dni pracy. Wattly liczy koszt według taryfy kraju, pokazuje obciążenie w ciągu doby i tygodnia, dzieli wydatki na obiekty i pokoje, dobiera panele słoneczne i liczy, ile wytrzyma UPS lub agregat.",
+        result: "Teraz w trakcie tworzenia. Obliczenia już działają po ukraińsku i angielsku, z aktualną ukraińską taryfą i licznikiem dwustrefowym.",
+        features: ["Koszt każdego urządzenia na dobę, miesiąc i rok", "Wykres obciążenia godzina po godzinie", "Obiekty i pokoje: mieszkanie, działka, biuro", "Panele słoneczne: ile potrzeba i kiedy się zwrócą", "Wyłączenia: na ile starczy stacji lub agregatu", "Odczyty licznika i porady, jak płacić mniej"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Ekran główny" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "Moje urządzenia i taryfa" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Panele słoneczne" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Wyłączenie prądu" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Ekran główny na telefonie" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Urządzenia na telefonie" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Wyłączenie na telefonie" }
         ]
       }
     },

@@ -22,6 +22,8 @@ const site_es = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Para bandas", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Calculadora de luz", project: "wattly" },
     { text: "Juego móvil", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
     { text: "Bots de WhatsApp",     project: "bots" },
@@ -115,6 +117,34 @@ const site_es = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Día del show en el móvil" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Escenario en el móvil" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "en desarrollo",
+      description:
+        "Wattly es una calculadora de electricidad: añade tus aparatos y ve al instante cuánto cuestan al día, al mes y al año. Además, paneles solares, cortes de luz y consejos para pagar menos.",
+      tech: ["App web", "Móvil + ordenador", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "La factura de la luz llega como un solo número y no se sabe qué consume más: el ordenador, el termo o el NAS. Y en un apagón hay que saber cuánto aguantará la estación de carga.",
+        solution: "Una calculadora donde cada aparato tiene su potencia, horas y días de uso. Wattly calcula el coste con la tarifa del país, muestra la carga por horas y semanas, separa el gasto por lugares y habitaciones, dimensiona paneles solares y calcula cuánto dura un SAI o un generador.",
+        result: "Ahora en desarrollo. El cálculo ya funciona en ucraniano e inglés, con la tarifa ucraniana actual y contador de doble tarifa.",
+        features: ["Coste de cada aparato al día, al mes y al año", "Gráfico de carga por horas", "Lugares y habitaciones: piso, casa de campo, oficina", "Paneles solares: cuántos hacen falta y cuándo se amortizan", "Apagones: cuánto dura una estación de carga o un generador", "Lecturas del contador y consejos para pagar menos"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Pantalla principal" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "Mis aparatos y tarifa" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Paneles solares" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Corte de luz" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Inicio en el móvil" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Aparatos en el móvil" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Corte de luz en el móvil" }
         ]
       }
     },

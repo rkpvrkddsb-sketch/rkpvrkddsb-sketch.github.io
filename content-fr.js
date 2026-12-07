@@ -22,6 +22,8 @@ const site_fr = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Pour les groupes", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Calculateur d'électricité", project: "wattly" },
     { text: "Jeu mobile", project: "game" },
     { text: "Bots Telegram",     project: "bots" },
     { text: "Bots WhatsApp",     project: "bots" },
@@ -115,6 +117,34 @@ const site_fr = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Jour J sur mobile" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Scène sur mobile" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "en développement",
+      description:
+        "Wattly est un calculateur d'électricité : ajoutez vos appareils et voyez tout de suite ce qu'ils coûtent par jour, mois et an. Plus panneaux solaires, coupures de courant et astuces pour payer moins.",
+      tech: ["Appli web", "Mobile + ordinateur", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "La facture d'électricité arrive en un seul chiffre, sans savoir ce qui consomme le plus : l'ordinateur, le chauffe-eau ou le NAS. Pendant une coupure, il faut aussi savoir combien de temps tiendra la station électrique.",
+        solution: "Un calculateur où chaque appareil a sa puissance, ses heures et ses jours d'utilisation. Wattly calcule le coût au tarif du pays, montre la charge par heure et par semaine, répartit les dépenses par lieux et pièces, dimensionne les panneaux solaires et calcule l'autonomie d'un onduleur ou d'un groupe électrogène.",
+        result: "En développement. Le calcul fonctionne déjà en ukrainien et en anglais, avec le tarif ukrainien actuel et un compteur heures pleines / creuses.",
+        features: ["Coût de chaque appareil par jour, mois et an", "Graphique de charge par heure", "Lieux et pièces : appartement, maison de campagne, bureau", "Panneaux solaires : combien et quand ils sont rentables", "Coupures : autonomie d'une station ou d'un groupe électrogène", "Relevés du compteur et astuces pour payer moins"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Écran principal" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "Mes appareils et tarif" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Panneaux solaires" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Coupure de courant" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Accueil sur mobile" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Appareils sur mobile" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Coupure sur mobile" }
         ]
       }
     },

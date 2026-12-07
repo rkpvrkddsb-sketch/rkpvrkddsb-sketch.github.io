@@ -22,6 +22,8 @@ const site_pt = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Para bandas", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Calculadora de energia", project: "wattly" },
     { text: "Jogo mobile", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
     { text: "Bots de WhatsApp",     project: "bots" },
@@ -115,6 +117,34 @@ const site_pt = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Dia do show no celular" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Palco no celular" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "em desenvolvimento",
+      description:
+        "Wattly é uma calculadora de energia: adicione seus aparelhos e veja na hora quanto custam por dia, mês e ano. Além de painéis solares, quedas de energia e dicas para pagar menos.",
+      tech: ["App web", "Celular + computador", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "A conta de luz chega como um único número, e não dá para saber o que mais consome: o computador, o aquecedor ou o NAS. E na falta de energia é preciso saber quanto tempo a estação de energia aguenta.",
+        solution: "Uma calculadora em que cada aparelho tem sua potência, horas e dias de uso. Wattly calcula o custo pela tarifa do país, mostra a carga por hora e por semana, divide os gastos por imóveis e cômodos, dimensiona painéis solares e calcula quanto dura um nobreak ou gerador.",
+        result: "Em desenvolvimento. O cálculo já funciona em ucraniano e inglês, com a tarifa ucraniana atual e medidor de dois horários.",
+        features: ["Custo de cada aparelho por dia, mês e ano", "Gráfico de carga por hora", "Imóveis e cômodos: apartamento, casa de campo, escritório", "Painéis solares: quantos e quando se pagam", "Quedas de energia: quanto dura uma estação ou gerador", "Leituras do medidor e dicas para pagar menos"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Tela principal" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "Meus aparelhos e tarifa" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Painéis solares" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Queda de energia" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Início no celular" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Aparelhos no celular" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Queda de energia no celular" }
         ]
       }
     },

@@ -22,6 +22,8 @@ const site_de = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Für Bands", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Stromrechner", project: "wattly" },
     { text: "Mobile Game", project: "game" },
     { text: "Telegram-Bots",     project: "bots" },
     { text: "WhatsApp-Bots",     project: "bots" },
@@ -115,6 +117,34 @@ const site_de = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Showtag auf dem Handy" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Bühne auf dem Handy" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "in Entwicklung",
+      description:
+        "Wattly ist ein Stromrechner: Geräte hinzufügen und sofort sehen, was sie pro Tag, Monat und Jahr kosten. Dazu Solaranlagen, Stromausfälle und Spartipps.",
+      tech: ["Web-App", "Handy + Desktop", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Die Stromrechnung kommt als eine Zahl, und unklar ist, was am meisten verbraucht: PC, Boiler oder NAS. Bei Stromausfällen muss man zudem wissen, wie lange die Powerstation reicht.",
+        solution: "Ein Rechner, in dem jedes Gerät eigene Leistung, Stunden und Tage hat. Wattly berechnet die Kosten nach Landestarif, zeigt die Last pro Stunde und Woche, teilt Kosten nach Orten und Räumen auf, plant Solarmodule und berechnet, wie lange USV oder Generator halten.",
+        result: "Jetzt in Entwicklung. Die Berechnung funktioniert bereits auf Ukrainisch und Englisch, mit aktuellem ukrainischem Tarif und Tag-/Nachtzähler.",
+        features: ["Kosten jedes Geräts pro Tag, Monat und Jahr", "Lastdiagramm nach Stunden", "Orte und Räume: Wohnung, Datscha, Büro", "Solaranlage: wie viele Module und wann sie sich lohnt", "Stromausfall: wie lange Powerstation oder Generator reichen", "Zählerstände und Spartipps"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Startbildschirm" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "Meine Geräte und Tarif" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Solaranlage" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Stromausfall" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Start auf dem Handy" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Geräte auf dem Handy" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Stromausfall auf dem Handy" }
         ]
       }
     },

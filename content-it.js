@@ -22,6 +22,8 @@ const site_it = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Per band", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Calcolatore di luce", project: "wattly" },
     { text: "Gioco mobile", project: "game" },
     { text: "Bot Telegram",     project: "bots" },
     { text: "Bot WhatsApp",     project: "bots" },
@@ -115,6 +117,34 @@ const site_it = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Giorno del concerto sul telefono" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Palco sul telefono" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Scaletta" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "in sviluppo",
+      description:
+        "Wattly è un calcolatore di elettricità: aggiungi i tuoi dispositivi e vedi subito quanto costano al giorno, al mese e all'anno. In più pannelli solari, blackout e consigli per pagare meno.",
+      tech: ["App web", "Telefono + computer", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "La bolletta arriva come un unico numero, e non si capisce cosa consuma di più: il computer, lo scaldabagno o il NAS. Durante un blackout bisogna anche sapere quanto durerà la power station.",
+        solution: "Un calcolatore in cui ogni dispositivo ha potenza, ore e giorni di utilizzo. Wattly calcola il costo con la tariffa del paese, mostra il carico per ora e per settimana, divide la spesa per luoghi e stanze, dimensiona i pannelli solari e calcola quanto dura un UPS o un generatore.",
+        result: "Ora in sviluppo. Il calcolo funziona già in ucraino e in inglese, con la tariffa ucraina attuale e il contatore bioraria.",
+        features: ["Costo di ogni dispositivo al giorno, mese e anno", "Grafico del carico ora per ora", "Luoghi e stanze: appartamento, casa di campagna, ufficio", "Pannelli solari: quanti servono e quando si ripagano", "Blackout: quanto dura una power station o un generatore", "Letture del contatore e consigli per pagare meno"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Schermata principale" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "I miei dispositivi e tariffa" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Pannelli solari" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Blackout" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Home sul telefono" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Dispositivi sul telefono" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Blackout sul telefono" }
         ]
       }
     },

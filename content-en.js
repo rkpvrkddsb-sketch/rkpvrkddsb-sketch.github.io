@@ -22,6 +22,8 @@ const site_en = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "For bands", project: "kulisy" },
+    { text: "Wattly", project: "wattly" },
+    { text: "Power calculator", project: "wattly" },
     { text: "Mobile game", project: "game" },
     { text: "Telegram bots",     project: "bots" },
     { text: "WhatsApp bots",     project: "bots" },
@@ -115,6 +117,34 @@ const site_en = {
           { src: "images/kul-phone-day.jpg", kind: "phone", cap: "Show day on a phone" },
           { src: "images/kul-phone-stage.jpg", kind: "phone", cap: "Stage on a phone" },
           { src: "images/kul-phone-set.jpg", kind: "phone", cap: "Setlist" }
+        ]
+      }
+    },
+    {
+      slug: "wattly",
+      title: "Wattly",
+      icon: "images/wattly-icon.svg",
+      year: "2026",
+      status: "in development",
+      description:
+        "Wattly is an electricity calculator: add your devices and instantly see what they cost per day, month and year. Plus solar panels, power outages and tips to pay less.",
+      tech: ["Web app", "Phone + desktop", "UA / EN"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "The power bill arrives as one number, and it's unclear what uses the most: the computer, the water heater or the NAS. During outages you also need to know how long a power station will last.",
+        solution: "A calculator where every device has its own wattage, hours and days of use. Wattly prices it at your country's tariff, shows a daily and weekly load chart, splits costs by places and rooms, sizes solar panels and works out how long a UPS or generator will last.",
+        result: "In development now. The calculation already works in Ukrainian and English, with the current Ukrainian tariff and a day/night meter.",
+        features: ["Cost of each device per day, month and year", "Hourly load chart", "Places and rooms: flat, country house, office", "Solar panels: how many you need and when they pay off", "Outages: how long a power station or generator lasts", "Meter readings and tips to pay less"],
+        gallery: [
+          { src: "images/wat-main.jpg", kind: "desk", cap: "Main screen" },
+          { src: "images/wat-devices.jpg", kind: "desk", cap: "My devices and tariff" },
+          { src: "images/wat-solar.jpg", kind: "desk", cap: "Solar panels" },
+          { src: "images/wat-outage.jpg", kind: "desk", cap: "Power outage" },
+          { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Main screen on a phone" },
+          { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Devices on a phone" },
+          { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Outage on a phone" }
         ]
       }
     },
