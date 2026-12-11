@@ -139,13 +139,14 @@ const site_fr = {
         result: "En développement, version 0.1. Elle se compile déjà pour Mac, et des builds automatiques pour Windows et Linux sont en préparation.",
         features: ["Consommation en direct en watts et graphique des dernières minutes", "Aujourd'hui, hier, ce mois et prévision", "Coût de chaque programme : Chrome, Telegram, jeux", "Budget mensuel avec alertes", "Icône dans la barre des menus du Mac et lancement automatique", "Ma maison : calculateur d'appareils, coupures, solaire", "Historique, rapport et export CSV", "5 thèmes clairs et sombres"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Vue d'ensemble : en direct" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Vue d'ensemble en thème clair" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "Ma maison : appareils" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Consommation par programme" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Historique par jour" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Rapport du mois" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Rapport en thème clair" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Vue d'ensemble, thème Wattly" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Vue d'ensemble, thème Apricot" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Vue d'ensemble, thème Fog (clair)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "Ma maison, thème Apricot (clair)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "Ma maison, thème Fog" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Programmes, thème Moss" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "Historique, thème Moss (clair)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Rapport, thème Dusk" }
         ]
       }
     },

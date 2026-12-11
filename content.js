@@ -140,13 +140,14 @@ const site_uk = {
         result: "Зараз у розробці, версія 0.1. Програма вже збирається для Mac, а для Windows і Linux готується автоматична збірка.",
         features: ["Живе споживання у ватах і графік останніх хвилин", "Сьогодні, вчора, місяць і прогноз у гривнях", "Скільки коштує кожна програма: Chrome, Telegram, ігри", "Бюджет на місяць зі сповіщеннями", "Значок у меню Mac і автозапуск", "Мій дім: калькулятор пристроїв, відключення, сонячна станція", "Історія, звіт і експорт у CSV", "5 тем у світлому й темному варіанті"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Огляд: живе споживання" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Огляд у світлій темі" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "Мій дім: пристрої" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Скільки споживає кожна програма" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Історія по днях" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Звіт за місяць" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Звіт у світлій темі" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Огляд, тема Ватлі" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Огляд, тема Apricot" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Огляд, тема Fog (світла)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "Мій дім, тема Apricot (світла)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "Мій дім, тема Fog" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Програми, тема Moss" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "Історія, тема Moss (світла)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Звіт, тема Dusk" }
         ]
       }
     },

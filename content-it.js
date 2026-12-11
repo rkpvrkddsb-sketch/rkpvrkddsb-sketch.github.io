@@ -139,13 +139,14 @@ const site_it = {
         result: "Ora in sviluppo, versione 0.1. Si compila già per Mac, e si stanno preparando le build automatiche per Windows e Linux.",
         features: ["Consumo in tempo reale in watt e grafico degli ultimi minuti", "Oggi, ieri, questo mese e previsione", "Quanto costa ogni programma: Chrome, Telegram, giochi", "Budget mensile con notifiche", "Icona nella barra dei menu del Mac e avvio automatico", "La mia casa: calcolatore, blackout, solare", "Cronologia, report ed esportazione CSV", "5 temi chiari e scuri"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Panoramica: in tempo reale" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Panoramica nel tema chiaro" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "La mia casa: dispositivi" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Consumo per programma" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Cronologia giornaliera" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Report del mese" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Report nel tema chiaro" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Panoramica, tema Wattly" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Panoramica, tema Apricot" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Panoramica, tema Fog (chiaro)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "La mia casa, tema Apricot (chiaro)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "La mia casa, tema Fog" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Programmi, tema Moss" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "Cronologia, tema Moss (chiaro)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Report, tema Dusk" }
         ]
       }
     },

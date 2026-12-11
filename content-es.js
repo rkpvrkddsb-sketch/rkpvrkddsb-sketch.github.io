@@ -139,13 +139,14 @@ const site_es = {
         result: "Ahora en desarrollo, versión 0.1. Ya se compila para Mac, y se prepara la compilación automática para Windows y Linux.",
         features: ["Consumo en vivo en vatios y gráfico de los últimos minutos", "Hoy, ayer, este mes y previsión", "Cuánto cuesta cada programa: Chrome, Telegram, juegos", "Presupuesto mensual con avisos", "Icono en la barra de menús del Mac e inicio automático", "Mi casa: calculadora de aparatos, cortes, solar", "Historial, informe y exportación CSV", "5 temas en claro y oscuro"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Resumen: consumo en vivo" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Resumen en tema claro" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "Mi casa: aparatos" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Consumo por programa" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Historial por días" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Informe mensual" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Informe en tema claro" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Resumen, tema Wattly" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Resumen, tema Apricot" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Resumen, tema Fog (claro)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "Mi casa, tema Apricot (claro)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "Mi casa, tema Fog" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Programas, tema Moss" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "Historial, tema Moss (claro)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Informe, tema Dusk" }
         ]
       }
     },

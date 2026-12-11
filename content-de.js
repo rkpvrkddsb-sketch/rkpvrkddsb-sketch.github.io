@@ -139,13 +139,14 @@ const site_de = {
         result: "Jetzt in Entwicklung, Version 0.1. Sie lässt sich bereits für Mac bauen, automatische Builds für Windows und Linux sind in Vorbereitung.",
         features: ["Live-Verbrauch in Watt mit Diagramm der letzten Minuten", "Heute, gestern, dieser Monat und Prognose", "Was jedes Programm kostet: Chrome, Telegram, Spiele", "Monatsbudget mit Benachrichtigungen", "Symbol in der Mac-Menüleiste und Autostart", "Mein Zuhause: Gerätrechner, Ausfälle, Solar", "Verlauf, Bericht und CSV-Export", "5 Themes hell und dunkel"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Übersicht: Live-Verbrauch" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Übersicht im hellen Theme" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "Mein Zuhause: Geräte" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Verbrauch pro Programm" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Verlauf nach Tagen" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Monatsbericht" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Bericht im hellen Theme" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Übersicht, Theme Wattly" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Übersicht, Theme Apricot" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Übersicht, Theme Fog (hell)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "Mein Zuhause, Theme Apricot (hell)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "Mein Zuhause, Theme Fog" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Programme, Theme Moss" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "Verlauf, Theme Moss (hell)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Bericht, Theme Dusk" }
         ]
       }
     },

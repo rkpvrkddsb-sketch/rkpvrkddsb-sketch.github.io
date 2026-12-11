@@ -139,13 +139,14 @@ const site_en = {
         result: "In development now, version 0.1. It already builds for Mac, and automatic builds for Windows and Linux are being set up.",
         features: ["Live power in watts with a chart of recent minutes", "Today, yesterday, this month and a forecast", "What each app costs: Chrome, Telegram, games", "Monthly budget with alerts", "Mac menu bar icon and launch at login", "My home: device calculator, outages, solar", "History, report and CSV export", "5 themes in light and dark"],
         gallery: [
-          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Overview: live power" },
-          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Overview in the light theme" },
-          { src: "images/wapp-home.jpg", kind: "desk", cap: "My home: devices" },
-          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Power use per app" },
-          { src: "images/wapp-history.jpg", kind: "desk", cap: "Daily history" },
-          { src: "images/wapp-report.jpg", kind: "desk", cap: "Monthly report" },
-          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Report in the light theme" }
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Overview, Wattly theme" },
+          { src: "images/wapp-apricot-overview.jpg", kind: "desk", cap: "Overview, Apricot theme" },
+          { src: "images/wapp-fog-overview.jpg", kind: "desk", cap: "Overview, Fog theme (light)" },
+          { src: "images/wapp-apricot-home.jpg", kind: "desk", cap: "My home, Apricot theme (light)" },
+          { src: "images/wapp-fog-home.jpg", kind: "desk", cap: "My home, Fog theme" },
+          { src: "images/wapp-moss-apps.jpg", kind: "desk", cap: "Apps, Moss theme" },
+          { src: "images/wapp-moss-history.jpg", kind: "desk", cap: "History, Moss theme (light)" },
+          { src: "images/wapp-dusk-report.jpg", kind: "desk", cap: "Report, Dusk theme" }
         ]
       }
     },
