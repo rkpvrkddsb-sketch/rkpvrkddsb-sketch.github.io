@@ -1324,3 +1324,11 @@ body[data-accent="glow"] .shot-frame:hover { box-shadow: 0 30px 50px -24px rgba(
 
 /* Іконка застосунку біля назви проєкту (поле icon у content.js) */
 .app-ico { display: inline-block; width: .95em; height: .95em; border-radius: 22%; vertical-align: -.12em; margin-right: .32em; box-shadow: 0 0 0 1px var(--line); }
+
+/* Телефон у картці «комп'ютер + телефон»: розмір від висоти картинки, а не від ширини,
+   щоб він завжди вміщався з запасом і не вилазив за краї навіть під час нахилу картки */
+.duo-phone { width: auto; height: 74%; max-width: none; max-height: 330px; bottom: 13%; right: 6%; }
+.project:hover .duo-phone { transform: translate(3px, -6px) rotate(2deg); }
+.project.tilting .duo-phone { transform: translate(calc(var(--px, 0) * 14px + 2px), calc(var(--py, 0) * 10px - 5px)) rotate(2deg); }
+.pp-visual .duo-phone { height: 76%; max-height: 520px; max-width: none; }
+@media (max-width: 599px) { .duo-phone { width: auto; height: 76%; bottom: 12%; right: 5%; } }
