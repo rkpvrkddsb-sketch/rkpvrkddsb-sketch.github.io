@@ -22,7 +22,9 @@ const site_de = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Für Bands", project: "kulisy" },
-    { text: "Wattly", project: "wattly" },
+    { text: "Wattly App", project: "wattly-app" },
+    { text: "Mac-App", project: "wattly-app" },
+    { text: "Wattly Web", project: "wattly" },
     { text: "Stromrechner", project: "wattly" },
     { text: "Mobile Game", project: "game" },
     { text: "Telegram-Bots",     project: "bots" },
@@ -121,13 +123,40 @@ const site_de = {
       }
     },
     {
+      slug: "wattly-app",
+      title: "Wattly App",
+      icon: "images/wattly-app-icon.svg",
+      year: "2026",
+      status: "in Entwicklung",
+      description:
+        "Wattly App ist eine Desktop-App, die im Hintergrund misst, wie viel Strom der Computer verbraucht und was das zu Ihrem Tarif kostet. Live-Watt, Monatsprognose, Budget und Kosten pro Programm. Ohne Internet und Anmeldung.",
+      tech: ["Mac · Windows · Linux", "Läuft im Hintergrund", "Offline"],
+      image: "images/wapp-overview.jpg",
+      link: "",
+      details: {
+        task: "Wattly Web zeigt bereits, was Haushaltsgeräte kosten. Doch meist sitzt man am Computer und weiß nicht, wie viel er gerade verbraucht und welche Programme schuld sind.",
+        solution: "Die App läuft im Hintergrund und in der Mac-Menüleiste. Auf einem MacBook liest sie echte Daten vom Power-Controller, auf anderen Rechnern schätzt sie nach CPU-Last. Sie zeigt Live-Watt, Summen für heute und den Monat mit Prognose, Aufteilung nach Programmen, Verlauf und Bericht. Der Haushaltsrechner der Web-Version ist auch dabei.",
+        result: "Jetzt in Entwicklung, Version 0.1. Sie lässt sich bereits für Mac bauen, automatische Builds für Windows und Linux sind in Vorbereitung.",
+        features: ["Live-Verbrauch in Watt mit Diagramm der letzten Minuten", "Heute, gestern, dieser Monat und Prognose", "Was jedes Programm kostet: Chrome, Telegram, Spiele", "Monatsbudget mit Benachrichtigungen", "Symbol in der Mac-Menüleiste und Autostart", "Mein Zuhause: Gerätrechner, Ausfälle, Solar", "Verlauf, Bericht und CSV-Export", "5 Themes hell und dunkel"],
+        gallery: [
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Übersicht: Live-Verbrauch" },
+          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Übersicht im hellen Theme" },
+          { src: "images/wapp-home.jpg", kind: "desk", cap: "Mein Zuhause: Geräte" },
+          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Verbrauch pro Programm" },
+          { src: "images/wapp-history.jpg", kind: "desk", cap: "Verlauf nach Tagen" },
+          { src: "images/wapp-report.jpg", kind: "desk", cap: "Monatsbericht" },
+          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Bericht im hellen Theme" }
+        ]
+      }
+    },
+    {
       slug: "wattly",
-      title: "Wattly",
+      title: "Wattly Web",
       icon: "images/wattly-icon.svg",
       year: "2026",
       status: "in Entwicklung",
       description:
-        "Wattly ist ein Stromrechner: Geräte hinzufügen und sofort sehen, was sie pro Tag, Monat und Jahr kosten. Dazu Solaranlagen, Stromausfälle und Spartipps.",
+        "Wattly Web ist ein Stromrechner im Browser: Geräte hinzufügen und sofort sehen, was sie pro Tag, Monat und Jahr kosten. Dazu Solaranlagen, Stromausfälle und Spartipps.",
       tech: ["Web-App", "Handy + Desktop", "UA / EN"],
       mock: "duo",
       image: "",

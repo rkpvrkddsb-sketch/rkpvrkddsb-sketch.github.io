@@ -22,7 +22,9 @@ const site_pl = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Dla zespołów", project: "kulisy" },
-    { text: "Wattly", project: "wattly" },
+    { text: "Wattly App", project: "wattly-app" },
+    { text: "Aplikacja na Maca", project: "wattly-app" },
+    { text: "Wattly Web", project: "wattly" },
     { text: "Kalkulator prądu", project: "wattly" },
     { text: "Gra mobilna", project: "game" },
     { text: "Boty Telegram",     project: "bots" },
@@ -121,13 +123,40 @@ const site_pl = {
       }
     },
     {
+      slug: "wattly-app",
+      title: "Wattly App",
+      icon: "images/wattly-app-icon.svg",
+      year: "2026",
+      status: "w trakcie tworzenia",
+      description:
+        "Wattly App to aplikacja na komputer, która w tle liczy, ile prądu zużywa komputer i ile to kosztuje według twojej taryfy. Waty na żywo, prognoza na miesiąc, budżet i koszt każdego programu. Bez internetu i rejestracji.",
+      tech: ["Mac · Windows · Linux", "Działa w tle", "Offline"],
+      image: "images/wapp-overview.jpg",
+      link: "",
+      details: {
+        task: "Wattly Web pokazuje już, ile kosztują domowe urządzenia. Ale najczęściej siedzimy przy komputerze i nie wiemy, ile zużywa teraz i które programy są winne.",
+        solution: "Aplikacja działa w tle i na pasku menu Maca. Na MacBooku czyta prawdziwe dane z kontrolera zasilania, na innych komputerach szacuje według obciążenia procesora. Pokazuje waty na żywo, sumy z dziś i z miesiąca z prognozą, podział na programy, historię i raport. Kalkulator domu z wersji webowej też jest w środku.",
+        result: "Teraz w trakcie tworzenia, wersja 0.1. Już buduje się na Maca, a automatyczne kompilacje na Windows i Linux są w przygotowaniu.",
+        features: ["Zużycie na żywo w watach i wykres ostatnich minut", "Dziś, wczoraj, ten miesiąc i prognoza", "Ile kosztuje każdy program: Chrome, Telegram, gry", "Budżet na miesiąc z powiadomieniami", "Ikona na pasku menu Maca i autostart", "Mój dom: kalkulator urządzeń, wyłączenia, fotowoltaika", "Historia, raport i eksport CSV", "5 motywów jasnych i ciemnych"],
+        gallery: [
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Przegląd: zużycie na żywo" },
+          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Przegląd w jasnym motywie" },
+          { src: "images/wapp-home.jpg", kind: "desk", cap: "Mój dom: urządzenia" },
+          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Zużycie każdego programu" },
+          { src: "images/wapp-history.jpg", kind: "desk", cap: "Historia dzienna" },
+          { src: "images/wapp-report.jpg", kind: "desk", cap: "Raport miesięczny" },
+          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Raport w jasnym motywie" }
+        ]
+      }
+    },
+    {
       slug: "wattly",
-      title: "Wattly",
+      title: "Wattly Web",
       icon: "images/wattly-icon.svg",
       year: "2026",
       status: "w trakcie tworzenia",
       description:
-        "Wattly to kalkulator prądu: dodaj swoje urządzenia i od razu zobacz, ile kosztują dziennie, miesięcznie i rocznie. Do tego panele słoneczne, wyłączenia prądu i porady, jak płacić mniej.",
+        "Wattly Web to kalkulator prądu w przeglądarce: dodaj swoje urządzenia i od razu zobacz, ile kosztują dziennie, miesięcznie i rocznie. Do tego panele słoneczne, wyłączenia prądu i porady, jak płacić mniej.",
       tech: ["Aplikacja webowa", "Telefon + komputer", "UA / EN"],
       mock: "duo",
       image: "",

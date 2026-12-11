@@ -22,7 +22,9 @@ const site_en = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "For bands", project: "kulisy" },
-    { text: "Wattly", project: "wattly" },
+    { text: "Wattly App", project: "wattly-app" },
+    { text: "Mac app", project: "wattly-app" },
+    { text: "Wattly Web", project: "wattly" },
     { text: "Power calculator", project: "wattly" },
     { text: "Mobile game", project: "game" },
     { text: "Telegram bots",     project: "bots" },
@@ -121,13 +123,40 @@ const site_en = {
       }
     },
     {
+      slug: "wattly-app",
+      title: "Wattly App",
+      icon: "images/wattly-app-icon.svg",
+      year: "2026",
+      status: "in development",
+      description:
+        "Wattly App is a desktop app that quietly tracks how much power your computer uses and what it costs at your tariff. Live watts, a monthly forecast, a budget and the cost of each app. No internet or sign-up needed.",
+      tech: ["Mac · Windows · Linux", "Runs in the background", "Works offline"],
+      image: "images/wapp-overview.jpg",
+      link: "",
+      details: {
+        task: "Wattly Web already shows what home devices cost. But most of the time people sit at a computer and have no idea how much it uses right now or which apps are to blame.",
+        solution: "The app lives in the background and in the Mac menu bar. On a MacBook it reads real data from the power controller; on other computers it estimates from CPU load. It shows live watts, totals for today and the month with a forecast, a per-app breakdown, history and a report. The home calculator from the web version is built in too.",
+        result: "In development now, version 0.1. It already builds for Mac, and automatic builds for Windows and Linux are being set up.",
+        features: ["Live power in watts with a chart of recent minutes", "Today, yesterday, this month and a forecast", "What each app costs: Chrome, Telegram, games", "Monthly budget with alerts", "Mac menu bar icon and launch at login", "My home: device calculator, outages, solar", "History, report and CSV export", "5 themes in light and dark"],
+        gallery: [
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Overview: live power" },
+          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Overview in the light theme" },
+          { src: "images/wapp-home.jpg", kind: "desk", cap: "My home: devices" },
+          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Power use per app" },
+          { src: "images/wapp-history.jpg", kind: "desk", cap: "Daily history" },
+          { src: "images/wapp-report.jpg", kind: "desk", cap: "Monthly report" },
+          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Report in the light theme" }
+        ]
+      }
+    },
+    {
       slug: "wattly",
-      title: "Wattly",
+      title: "Wattly Web",
       icon: "images/wattly-icon.svg",
       year: "2026",
       status: "in development",
       description:
-        "Wattly is an electricity calculator: add your devices and instantly see what they cost per day, month and year. Plus solar panels, power outages and tips to pay less.",
+        "Wattly Web is an in-browser electricity calculator: add your devices and instantly see what they cost per day, month and year. Plus solar panels, power outages and tips to pay less.",
       tech: ["Web app", "Phone + desktop", "UA / EN"],
       mock: "duo",
       image: "",

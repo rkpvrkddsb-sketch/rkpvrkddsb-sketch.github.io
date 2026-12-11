@@ -22,7 +22,9 @@ const site_pt = {
     { text: "Vernola", project: "maps" },
     { text: "Kulisy", project: "kulisy" },
     { text: "Para bandas", project: "kulisy" },
-    { text: "Wattly", project: "wattly" },
+    { text: "Wattly App", project: "wattly-app" },
+    { text: "App para Mac", project: "wattly-app" },
+    { text: "Wattly Web", project: "wattly" },
     { text: "Calculadora de energia", project: "wattly" },
     { text: "Jogo mobile", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
@@ -121,13 +123,40 @@ const site_pt = {
       }
     },
     {
+      slug: "wattly-app",
+      title: "Wattly App",
+      icon: "images/wattly-app-icon.svg",
+      year: "2026",
+      status: "em desenvolvimento",
+      description:
+        "Wattly App é um app de computador que, em segundo plano, calcula quanta energia o computador consome e quanto isso custa na sua tarifa. Watts ao vivo, previsão do mês, orçamento e custo de cada programa. Sem internet nem cadastro.",
+      tech: ["Mac · Windows · Linux", "Em segundo plano", "Offline"],
+      image: "images/wapp-overview.jpg",
+      link: "",
+      details: {
+        task: "O Wattly Web já mostra quanto custam os aparelhos de casa. Mas na maior parte do tempo estamos no computador sem saber quanto ele consome agora e quais programas são os culpados.",
+        solution: "O app roda em segundo plano e na barra de menus do Mac. Num MacBook lê dados reais do controlador de energia; em outros computadores estima pela carga do processador. Mostra watts ao vivo, totais de hoje e do mês com previsão, divisão por programa, histórico e relatório. A calculadora da casa da versão web também está incluída.",
+        result: "Em desenvolvimento, versão 0.1. Já compila para Mac, e as compilações automáticas para Windows e Linux estão sendo preparadas.",
+        features: ["Consumo ao vivo em watts e gráfico dos últimos minutos", "Hoje, ontem, este mês e previsão", "Quanto custa cada programa: Chrome, Telegram, jogos", "Orçamento mensal com alertas", "Ícone na barra de menus do Mac e início automático", "Minha casa: calculadora de aparelhos, quedas de energia, solar", "Histórico, relatório e exportação CSV", "5 temas claros e escuros"],
+        gallery: [
+          { src: "images/wapp-overview.jpg", kind: "desk", cap: "Visão geral: ao vivo" },
+          { src: "images/wapp-overview-light.jpg", kind: "desk", cap: "Visão geral no tema claro" },
+          { src: "images/wapp-home.jpg", kind: "desk", cap: "Minha casa: aparelhos" },
+          { src: "images/wapp-apps.jpg", kind: "desk", cap: "Consumo por programa" },
+          { src: "images/wapp-history.jpg", kind: "desk", cap: "Histórico diário" },
+          { src: "images/wapp-report.jpg", kind: "desk", cap: "Relatório do mês" },
+          { src: "images/wapp-report-light.jpg", kind: "desk", cap: "Relatório no tema claro" }
+        ]
+      }
+    },
+    {
       slug: "wattly",
-      title: "Wattly",
+      title: "Wattly Web",
       icon: "images/wattly-icon.svg",
       year: "2026",
       status: "em desenvolvimento",
       description:
-        "Wattly é uma calculadora de energia: adicione seus aparelhos e veja na hora quanto custam por dia, mês e ano. Além de painéis solares, quedas de energia e dicas para pagar menos.",
+        "Wattly Web é uma calculadora de energia no navegador: adicione seus aparelhos e veja na hora quanto custam por dia, mês e ano. Além de painéis solares, quedas de energia e dicas para pagar menos.",
       tech: ["App web", "Celular + computador", "UA / EN"],
       mock: "duo",
       image: "",
