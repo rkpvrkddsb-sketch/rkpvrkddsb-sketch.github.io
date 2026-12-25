@@ -26,6 +26,10 @@ const site_en = {
     { text: "Mac app", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Power calculator", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Sport with friends", project: "sportscope" },
+    { text: "J13 Logistics", project: "logistyka" },
+    { text: "Supply system", project: "logistyka" },
     { text: "Mobile game", project: "game" },
     { text: "Telegram bots",     project: "bots" },
     { text: "WhatsApp bots",     project: "bots" },
@@ -175,6 +179,62 @@ const site_en = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Main screen on a phone" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Devices on a phone" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Outage on a phone" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "in development",
+      description:
+        "SportScope is an app for football with friends, amateur teams and coaches. An interactive pitch, line-ups and formations, live match tracking, tactics and player stats. Works offline on iPhone, iPad, Mac, Android and Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Offline"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Amateur football runs on group chats and memory: who played, what the score was, who scored. Youth coaches lack a simple tool for sessions and formations.",
+        solution: "The pitch fills the screen and the controls float above it on glass panels. Drag players around, log goals, subs and cards in the player card. There's a tactics board with passes and zones, team balancing, tournaments, a coach's session plan and season analytics.",
+        result: "In development now, version 0.21. The football module already runs on Mac and iPhone; basketball, volleyball, tennis and hockey come next.",
+        features: ["Interactive pitch: drag players and formations", "Match tracking: goals, subs, cards, timer", "Tactics board: passes, zones, play steps", "Line-ups and team balancing", "Player card with stats and progress", "Modes for yourself, friends and coaches", "Tournaments and season analytics", "No internet or sign-up needed"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Match on a computer" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Tactics board" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Line-up and formation" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Match on a phone" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Player card" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Coach overview" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Analytics" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logistics",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "in development",
+      description:
+        "A supply system for a factory: stock, orders, production, contracts and quality in one place. The server runs at the factory, staff use it in the browser, and the warehouse appears as a live 3D map.",
+      tech: ["Node.js", "Browser", "3D warehouse"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "In manufacturing, stock, purchasing and contracts live in separate spreadsheets. Nobody sees what will run out soon, which orders are late, or whether the factory will meet a contract.",
+        solution: "One system with director, manager and storekeeper roles. Issuing, receiving and stocktakes, minimum levels, approval for orders over the limit, products with bills of materials and jobs, contracts with delay risk, batch quality checks, printable documents and a tamper-proof movement log. The home screen shows what to decide today.",
+        result: "In development now, version 0.1. The core sections already run on the factory network; shipment routes, fleet, finance and English come next.",
+        features: ["Stock: issue, receive, stocktake, minimums", "3D warehouse map with a racks and zones editor", "Orders with approvals and supplier reliability", "Production: products, jobs, how many can be built now", "Contracts with delay risk and partial shipments", "Quality: batch checks, defects, serial numbers", "Waybills and certificates to print or PDF", "Excel and CSV, backups, changes visible to everyone at once"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Factory: what to decide today" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Stock" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Orders" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Production" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Contracts" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Quality" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "On a phone" }
         ]
       }
     },

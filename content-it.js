@@ -26,6 +26,10 @@ const site_it = {
     { text: "App per Mac", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Calcolatore di luce", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Sport con amici", project: "sportscope" },
+    { text: "J13 Logistica", project: "logistyka" },
+    { text: "Sistema di approvvigionamento", project: "logistyka" },
     { text: "Gioco mobile", project: "game" },
     { text: "Bot Telegram",     project: "bots" },
     { text: "Bot WhatsApp",     project: "bots" },
@@ -175,6 +179,62 @@ const site_it = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Home sul telefono" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Dispositivi sul telefono" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Blackout sul telefono" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "in sviluppo",
+      description:
+        "SportScope è un'app per il calcio con gli amici, le squadre amatoriali e gli allenatori. Campo interattivo, formazioni, partita in diretta, tattica e statistiche dei giocatori. Funziona offline su iPhone, iPad, Mac, Android e Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Offline"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Il calcio amatoriale vive di chat e memoria: chi ha giocato, com'è finita, chi ha segnato. Agli allenatori dei ragazzi manca uno strumento semplice per allenamenti e formazioni.",
+        solution: "Il campo occupa tutto lo schermo e i comandi galleggiano sopra su pannelli di vetro. Trascini i giocatori e nella loro scheda segni gol, cambi e cartellini. Ci sono lavagna tattica con passaggi e zone, bilanciamento squadre, tornei, piano di allenamento e analisi della stagione.",
+        result: "Ora in sviluppo, versione 0.21. Il modulo calcio funziona già su Mac e iPhone; seguiranno basket, pallavolo, tennis e hockey.",
+        features: ["Campo interattivo: trascina giocatori e formazioni", "Partita in diretta: gol, cambi, cartellini, timer", "Lavagna tattica: passaggi, zone, schemi passo passo", "Rosa e bilanciamento squadre", "Scheda giocatore con statistiche e progressi", "Modalità per te, amici e allenatore", "Tornei e analisi della stagione", "Senza internet né registrazione"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Partita al computer" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Lavagna tattica" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Rosa e formazione" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Partita sul telefono" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Scheda giocatore" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Panoramica allenatore" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Analisi" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logistica",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "in sviluppo",
+      description:
+        "Un sistema di approvvigionamento per una fabbrica: magazzino, ordini, produzione, contratti e qualità in un unico posto. Il server sta in fabbrica, il personale entra dal browser e il magazzino appare come una mappa 3D dal vivo.",
+      tech: ["Node.js", "Browser", "Magazzino 3D"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "In produzione magazzino, acquisti e contratti stanno in fogli separati. Nessuno vede cosa sta per finire, quali ordini sono in ritardo né se la fabbrica rispetterà un contratto.",
+        solution: "Un unico sistema con ruoli di direttore, manager e magazziniere. Prelievi, ricevimenti e inventari, scorte minime, approvazione degli ordini oltre il limite, prodotti con distinta base e ordini di lavoro, contratti con rischio di ritardo, controllo qualità dei lotti, documenti stampabili e un registro dei movimenti non modificabile. La schermata principale mostra cosa decidere oggi.",
+        result: "Ora in sviluppo, versione 0.1. Le sezioni principali funzionano già nella rete della fabbrica; seguiranno percorsi di spedizione, parco mezzi, finanze e inglese.",
+        features: ["Magazzino: prelievi, ricevimenti, inventario, minimi", "Mappa 3D del magazzino con editor di scaffali e zone", "Ordini con approvazione e affidabilità dei fornitori", "Produzione: prodotti, ordini, quanto si può assemblare ora", "Contratti con rischio di ritardo e spedizioni parziali", "Qualità: controllo lotti, scarti, numeri di serie", "Bolle e verbali da stampare o in PDF", "Excel e CSV, backup, modifiche visibili subito a tutti"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Fabbrica: cosa decidere oggi" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Magazzino" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Ordini" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Produzione" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Contratti" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Qualità" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "Sul telefono" }
         ]
       }
     },

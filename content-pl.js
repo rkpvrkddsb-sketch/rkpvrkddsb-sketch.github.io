@@ -26,6 +26,10 @@ const site_pl = {
     { text: "Aplikacja na Maca", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Kalkulator prądu", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Sport z przyjaciółmi", project: "sportscope" },
+    { text: "J13 Logistyka", project: "logistyka" },
+    { text: "System zaopatrzenia", project: "logistyka" },
     { text: "Gra mobilna", project: "game" },
     { text: "Boty Telegram",     project: "bots" },
     { text: "Boty WhatsApp",     project: "bots" },
@@ -175,6 +179,62 @@ const site_pl = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Ekran główny na telefonie" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Urządzenia na telefonie" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Wyłączenie na telefonie" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "w trakcie tworzenia",
+      description:
+        "SportScope to aplikacja do piłki z przyjaciółmi, drużyn amatorskich i trenerów. Interaktywne boisko, składy i ustawienia, prowadzenie meczu na żywo, taktyka i statystyki zawodników. Działa offline na iPhone, iPad, Mac, Android i Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Offline"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Amatorska piłka opiera się na czatach i pamięci: kto grał, jaki był wynik, kto strzelił. Trenerom dzieci brakuje prostego narzędzia do zajęć i ustawień.",
+        solution: "Boisko zajmuje cały ekran, a sterowanie unosi się nad nim na szklanych panelach. Przeciągasz zawodników, w karcie zawodnika zapisujesz gole, zmiany i kartki. Jest tablica taktyczna z podaniami i strefami, balans drużyn, turnieje, plan zajęć dla trenera i analityka sezonu.",
+        result: "Teraz w trakcie tworzenia, wersja 0.21. Moduł piłkarski działa już na Macu i iPhonie, dalej koszykówka, siatkówka, tenis i hokej.",
+        features: ["Interaktywne boisko: przeciąganie zawodników i ustawień", "Prowadzenie meczu: gole, zmiany, kartki, zegar", "Tablica taktyczna: podania, strefy, kroki akcji", "Skład i balans drużyn", "Karta zawodnika ze statystyką i postępem", "Tryby dla siebie, przyjaciół i trenera", "Turnieje i analityka sezonu", "Bez internetu i rejestracji"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Mecz na komputerze" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Tablica taktyczna" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Skład i ustawienie" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Mecz na telefonie" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Karta zawodnika" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Przegląd trenera" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Analityka" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logistyka",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "w trakcie tworzenia",
+      description:
+        "System zaopatrzenia dla zakładu: magazyn, zamówienia, produkcja, kontrakty i jakość w jednym miejscu. Serwer stoi w zakładzie, pracownicy wchodzą przez przeglądarkę, a magazyn widać jako żywy plan 3D.",
+      tech: ["Node.js", "Przeglądarka", "Magazyn 3D"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "W produkcji magazyn, zakupy i kontrakty są w osobnych arkuszach. Nikt nie widzi, czego wkrótce zabraknie, które zamówienia się spóźniają i czy zakład zdąży z kontraktem.",
+        solution: "Jeden system z rolami dyrektora, menedżera i magazyniera. Wydania, przyjęcia i inwentaryzacja, minima, zatwierdzanie zamówień ponad limit, wyroby ze składnikami i zlecenia, kontrakty z ryzykiem opóźnienia, kontrola jakości partii, dokumenty do druku i niezmienny dziennik ruchów. Ekran główny pokazuje, co trzeba dziś zdecydować.",
+        result: "Teraz w trakcie tworzenia, wersja 0.1. Główne działy działają już w sieci zakładu; dalej trasy wysyłek, flota, finanse i język angielski.",
+        features: ["Magazyn: wydania, przyjęcia, inwentaryzacja, minima", "Plan 3D magazynu z edytorem regałów i stref", "Zamówienia z zatwierdzaniem i rzetelnością dostawców", "Produkcja: wyroby, zlecenia, ile można złożyć teraz", "Kontrakty z ryzykiem opóźnienia i wysyłkami częściowymi", "Jakość: kontrola partii, braki, numery seryjne", "Listy przewozowe i protokoły do druku lub PDF", "Excel i CSV, kopie zapasowe, zmiany widoczne od razu dla wszystkich"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Zakład: co zdecydować dziś" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Magazyn" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Zamówienia" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Produkcja" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Kontrakty" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Jakość" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "Na telefonie" }
         ]
       }
     },

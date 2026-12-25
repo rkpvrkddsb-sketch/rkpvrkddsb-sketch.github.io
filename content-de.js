@@ -26,6 +26,10 @@ const site_de = {
     { text: "Mac-App", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Stromrechner", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Sport mit Freunden", project: "sportscope" },
+    { text: "J13 Logistik", project: "logistyka" },
+    { text: "Versorgungssystem", project: "logistyka" },
     { text: "Mobile Game", project: "game" },
     { text: "Telegram-Bots",     project: "bots" },
     { text: "WhatsApp-Bots",     project: "bots" },
@@ -175,6 +179,62 @@ const site_de = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Start auf dem Handy" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Geräte auf dem Handy" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Stromausfall auf dem Handy" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "in Entwicklung",
+      description:
+        "SportScope ist eine App für Fußball mit Freunden, Amateurteams und Trainer. Interaktives Spielfeld, Aufstellungen, Live-Spielverlauf, Taktik und Spielerstatistiken. Funktioniert offline auf iPhone, iPad, Mac, Android und Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Offline"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Amateurfußball läuft über Chats und Gedächtnis: wer gespielt hat, wie es ausging, wer getroffen hat. Jugendtrainern fehlt ein einfaches Werkzeug für Training und Aufstellungen.",
+        solution: "Das Spielfeld füllt den Bildschirm, die Bedienung schwebt darüber auf Glasflächen. Spieler werden verschoben, in der Spielerkarte trägt man Tore, Wechsel und Karten ein. Dazu Taktiktafel mit Pässen und Zonen, Teamausgleich, Turniere, Trainingsplan und Saisonanalyse.",
+        result: "Jetzt in Entwicklung, Version 0.21. Das Fußballmodul läuft bereits auf Mac und iPhone; Basketball, Volleyball, Tennis und Hockey folgen.",
+        features: ["Interaktives Spielfeld: Spieler und Aufstellungen ziehen", "Spielverlauf: Tore, Wechsel, Karten, Uhr", "Taktiktafel: Pässe, Zonen, Spielzüge", "Kader und Teamausgleich", "Spielerkarte mit Statistik und Fortschritt", "Modi für dich, Freunde und Trainer", "Turniere und Saisonanalyse", "Ohne Internet und Anmeldung"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Spiel am Computer" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Taktiktafel" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Kader und Aufstellung" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Spiel auf dem Handy" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Spielerkarte" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Übersicht für Trainer" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Analyse" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logistik",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "in Entwicklung",
+      description:
+        "Ein Versorgungssystem für ein Werk: Lager, Bestellungen, Produktion, Verträge und Qualität an einem Ort. Der Server steht im Werk, die Mitarbeiter arbeiten im Browser, das Lager erscheint als lebendige 3D-Karte.",
+      tech: ["Node.js", "Browser", "3D-Lager"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "In der Produktion stehen Lager, Einkauf und Verträge in getrennten Tabellen. Niemand sieht, was bald fehlt, welche Bestellungen sich verspäten und ob das Werk einen Vertrag schafft.",
+        solution: "Ein System mit Rollen für Leitung, Management und Lagerist. Ausgabe, Annahme und Inventur, Mindestbestände, Freigabe für Bestellungen über dem Limit, Produkte mit Stücklisten und Aufträgen, Verträge mit Verzugsrisiko, Qualitätsprüfung von Chargen, druckbare Dokumente und ein unveränderliches Bewegungsjournal. Der Startbildschirm zeigt, was heute zu entscheiden ist.",
+        result: "Jetzt in Entwicklung, Version 0.1. Die Kernbereiche laufen bereits im Werksnetz; Lieferrouten, Fuhrpark, Finanzen und Englisch folgen.",
+        features: ["Lager: Ausgabe, Annahme, Inventur, Mindestbestände", "3D-Lagerkarte mit Editor für Regale und Zonen", "Bestellungen mit Freigabe und Lieferantenbewertung", "Produktion: Produkte, Aufträge, was sich jetzt bauen lässt", "Verträge mit Verzugsrisiko und Teillieferungen", "Qualität: Chargenprüfung, Ausschuss, Seriennummern", "Lieferscheine und Protokolle zum Drucken oder als PDF", "Excel und CSV, Backups, Änderungen sofort für alle sichtbar"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Werk: was heute zu entscheiden ist" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Lager" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Bestellungen" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Produktion" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Verträge" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Qualität" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "Auf dem Handy" }
         ]
       }
     },

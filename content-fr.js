@@ -26,6 +26,10 @@ const site_fr = {
     { text: "Appli Mac", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Calculateur d'électricité", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Sport entre amis", project: "sportscope" },
+    { text: "J13 Logistique", project: "logistyka" },
+    { text: "Système d'approvisionnement", project: "logistyka" },
     { text: "Jeu mobile", project: "game" },
     { text: "Bots Telegram",     project: "bots" },
     { text: "Bots WhatsApp",     project: "bots" },
@@ -175,6 +179,62 @@ const site_fr = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Accueil sur mobile" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Appareils sur mobile" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Coupure sur mobile" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "en développement",
+      description:
+        "SportScope est une appli pour le foot entre amis, les équipes amateurs et les entraîneurs. Terrain interactif, compositions, suivi du match en direct, tactique et statistiques des joueurs. Fonctionne hors ligne sur iPhone, iPad, Mac, Android et Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Hors ligne"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "Le foot amateur repose sur les groupes de discussion et la mémoire : qui a joué, quel score, qui a marqué. Les entraîneurs de jeunes manquent d'un outil simple pour les séances et les compositions.",
+        solution: "Le terrain occupe tout l'écran et les commandes flottent au-dessus sur des panneaux de verre. On déplace les joueurs, on note buts, remplacements et cartons dans leur fiche. Tableau tactique avec passes et zones, équilibrage des équipes, tournois, plan de séance et analyse de la saison.",
+        result: "En développement, version 0.21. Le module football tourne déjà sur Mac et iPhone ; basket, volley, tennis et hockey suivront.",
+        features: ["Terrain interactif : déplacer joueurs et compositions", "Match en direct : buts, changements, cartons, chrono", "Tableau tactique : passes, zones, étapes de jeu", "Effectif et équilibrage des équipes", "Fiche joueur avec stats et progrès", "Modes pour soi, les amis et l'entraîneur", "Tournois et analyse de la saison", "Sans internet ni inscription"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Match sur ordinateur" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Tableau tactique" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Effectif et composition" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Match sur mobile" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Fiche joueur" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Vue de l'entraîneur" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Analyse" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logistique",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "en développement",
+      description:
+        "Un système d'approvisionnement pour une usine : stock, commandes, production, contrats et qualité au même endroit. Le serveur est à l'usine, le personnel y accède par le navigateur, et l'entrepôt s'affiche en plan 3D vivant.",
+      tech: ["Node.js", "Navigateur", "Entrepôt 3D"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "En production, le stock, les achats et les contrats vivent dans des tableurs séparés. Personne ne voit ce qui va manquer, quelles commandes sont en retard ni si l'usine tiendra un contrat.",
+        solution: "Un seul système avec les rôles directeur, manager et magasinier. Sorties, réceptions et inventaires, seuils minimums, validation des commandes au-delà de la limite, produits avec nomenclature et ordres de fabrication, contrats avec risque de retard, contrôle qualité des lots, documents imprimables et journal des mouvements infalsifiable. L'écran d'accueil montre quoi décider aujourd'hui.",
+        result: "En développement, version 0.1. Les sections principales tournent déjà sur le réseau de l'usine ; suivront tournées de livraison, flotte, finances et anglais.",
+        features: ["Stock : sorties, réceptions, inventaire, minimums", "Plan 3D de l'entrepôt avec éditeur de rayonnages et zones", "Commandes avec validation et fiabilité des fournisseurs", "Production : produits, ordres, combien on peut assembler", "Contrats avec risque de retard et livraisons partielles", "Qualité : contrôle des lots, rebuts, numéros de série", "Bons de livraison et procès-verbaux à imprimer ou en PDF", "Excel et CSV, sauvegardes, changements visibles par tous aussitôt"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Usine : quoi décider aujourd'hui" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Stock" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Commandes" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Production" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Contrats" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Qualité" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "Sur mobile" }
         ]
       }
     },

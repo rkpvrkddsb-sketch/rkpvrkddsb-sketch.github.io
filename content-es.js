@@ -26,6 +26,10 @@ const site_es = {
     { text: "App para Mac", project: "wattly-app" },
     { text: "Wattly Web", project: "wattly" },
     { text: "Calculadora de luz", project: "wattly" },
+    { text: "SportScope", project: "sportscope" },
+    { text: "Deporte con amigos", project: "sportscope" },
+    { text: "J13 Logística", project: "logistyka" },
+    { text: "Sistema de suministro", project: "logistyka" },
     { text: "Juego móvil", project: "game" },
     { text: "Bots de Telegram",     project: "bots" },
     { text: "Bots de WhatsApp",     project: "bots" },
@@ -175,6 +179,62 @@ const site_es = {
           { src: "images/wat-phone-main.jpg", kind: "phone", cap: "Inicio en el móvil" },
           { src: "images/wat-phone-devices.jpg", kind: "phone", cap: "Aparatos en el móvil" },
           { src: "images/wat-phone-outage.jpg", kind: "phone", cap: "Corte de luz en el móvil" }
+        ]
+      }
+    },
+    {
+      slug: "sportscope",
+      title: "SportScope",
+      icon: "images/sportscope-icon.png",
+      year: "2026",
+      status: "en desarrollo",
+      description:
+        "SportScope es una app para el fútbol con amigos, equipos amateur y entrenadores. Campo interactivo, alineaciones, seguimiento del partido en vivo, táctica y estadísticas de jugadores. Funciona sin conexión en iPhone, iPad, Mac, Android y Windows.",
+      tech: ["Flutter", "iPhone · iPad · Mac", "Sin conexión"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "El fútbol amateur vive en chats y en la memoria: quién jugó, cómo quedó, quién marcó. A los entrenadores de niños les falta una herramienta sencilla para sesiones y alineaciones.",
+        solution: "El campo ocupa toda la pantalla y los controles flotan encima en paneles de cristal. Arrastras jugadores y en su ficha anotas goles, cambios y tarjetas. Hay pizarra táctica con pases y zonas, equilibrio de equipos, torneos, plan de entrenamiento y análisis de la temporada.",
+        result: "Ahora en desarrollo, versión 0.21. El módulo de fútbol ya funciona en Mac y iPhone; después vendrán baloncesto, voleibol, tenis y hockey.",
+        features: ["Campo interactivo: arrastra jugadores y alineaciones", "Partido en vivo: goles, cambios, tarjetas, cronómetro", "Pizarra táctica: pases, zonas, jugadas paso a paso", "Plantilla y equilibrio de equipos", "Ficha del jugador con estadísticas y progreso", "Modos para ti, amigos y entrenador", "Torneos y análisis de la temporada", "Sin internet ni registro"],
+        gallery: [
+          { src: "images/ss-match.jpg", kind: "desk", cap: "Partido en el ordenador" },
+          { src: "images/ss-tactics.jpg", kind: "desk", cap: "Pizarra táctica" },
+          { src: "images/ss-squad.jpg", kind: "desk", cap: "Plantilla y alineación" },
+          { src: "images/ss-phone-match.jpg", kind: "phone", cap: "Partido en el móvil" },
+          { src: "images/ss-phone-player.jpg", kind: "phone", cap: "Ficha del jugador" },
+          { src: "images/ss-phone-overview.jpg", kind: "phone", cap: "Resumen del entrenador" },
+          { src: "images/ss-phone-insights.jpg", kind: "phone", cap: "Análisis" }
+        ]
+      }
+    },
+    {
+      slug: "logistyka",
+      title: "J13 Logística",
+      icon: "images/logistyka-icon.svg",
+      year: "2026",
+      status: "en desarrollo",
+      description:
+        "Un sistema de suministro para una fábrica: almacén, pedidos, producción, contratos y calidad en un solo lugar. El servidor está en la fábrica, el personal entra desde el navegador y el almacén se ve como un mapa 3D en vivo.",
+      tech: ["Node.js", "Navegador", "Almacén 3D"],
+      mock: "duo",
+      image: "",
+      link: "",
+      details: {
+        task: "En la producción, el almacén, las compras y los contratos están en hojas separadas. Nadie ve qué va a faltar pronto, qué pedidos se retrasan ni si la fábrica cumplirá un contrato.",
+        solution: "Un solo sistema con roles de director, gerente y almacenero. Salidas, entradas e inventario, mínimos, aprobación de pedidos sobre el límite, productos con componentes y órdenes de trabajo, contratos con riesgo de retraso, control de calidad de lotes, documentos para imprimir y un registro de movimientos inalterable. La pantalla principal muestra qué decidir hoy.",
+        result: "Ahora en desarrollo, versión 0.1. Las secciones principales ya funcionan en la red de la fábrica; siguen rutas de envío, flota, finanzas e inglés.",
+        features: ["Almacén: salidas, entradas, inventario, mínimos", "Mapa 3D del almacén con editor de estanterías y zonas", "Pedidos con aprobaciones y fiabilidad de proveedores", "Producción: productos, órdenes, cuánto se puede montar ya", "Contratos con riesgo de retraso y envíos parciales", "Calidad: control de lotes, defectos, números de serie", "Albaranes y actas para imprimir o en PDF", "Excel y CSV, copias de seguridad, cambios visibles al instante"],
+        gallery: [
+          { src: "images/lg-factory.jpg", kind: "desk", cap: "Fábrica: qué decidir hoy" },
+          { src: "images/lg-stock.jpg", kind: "desk", cap: "Almacén" },
+          { src: "images/lg-orders.jpg", kind: "desk", cap: "Pedidos" },
+          { src: "images/lg-production.jpg", kind: "desk", cap: "Producción" },
+          { src: "images/lg-contracts.jpg", kind: "desk", cap: "Contratos" },
+          { src: "images/lg-quality.jpg", kind: "desk", cap: "Calidad" },
+          { src: "images/lg-phone.jpg", kind: "phone", cap: "En el móvil" }
         ]
       }
     },
